@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Remplace VOTRE-DOMAINE par ton domaine (voir README)
-Sitemap: https://VOTRE-DOMAINE.vercel.app/sitemap.xml
+Sitemap: https://digital-business-revolution-2027.vercel.app/sitemap.xml
