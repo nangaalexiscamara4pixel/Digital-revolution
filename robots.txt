@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Remplace VOTRE-DOMAINE par ton domaine (voir README)
+Sitemap: https://VOTRE-DOMAINE.vercel.app/sitemap.xml

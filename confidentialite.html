@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité — DIGITAL BUSINESS REVOLUTION 2027</title>
+  <meta name="description" content="Politique de confidentialité des inscriptions à la masterclass DIGITAL BUSINESS REVOLUTION 2027.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#070814">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .legal { padding: 120px 0 80px; }
+    .legal h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin-bottom: 10px; }
+    .legal h2 { font-size: 1.25rem; margin: 36px 0 12px; color: var(--violet-2); }
+    .legal p, .legal li { color: var(--text-2); }
+    .legal ul { padding-left: 22px; display: grid; gap: 6px; }
+    .legal a { color: var(--cyan); text-decoration: underline; }
+    .legal .back { display: inline-flex; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header class="header is-scrolled">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Retour à l'accueil">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+          <path d="M20 4 37 34H3z" fill="none" stroke="url(#g)" stroke-width="3" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo__text"><strong>DBR</strong><span>2027</span></span>
+      </a>
+      <a href="index.html#inscription" class="btn btn--primary btn--sm">Je réserve ma place</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container container--narrow">
+      <span class="eyebrow">Informations légales</span>
+      <h1>Politique de confidentialité</h1>
+      <p class="muted small">Dernière mise à jour : décembre 2026</p>
+
+      <h2>1. Responsable du traitement</h2>
+      <p>Les données collectées via le formulaire d'inscription sont traitées par l'organisateur de la masterclass <strong>DIGITAL BUSINESS REVOLUTION 2027</strong><span data-cfg-inline="organizerName"></span>. Pour toute question, tu peux le contacter <span data-contact>via les coordonnées indiquées sur la page d'accueil</span>.</p>
+
+      <h2>2. Données collectées</h2>
+      <ul>
+        <li>Nom complet ;</li>
+        <li>Numéro WhatsApp ;</li>
+        <li>Adresse e-mail ;</li>
+        <li>Pays de résidence ;</li>
+        <li>Activité ou situation actuelle ;</li>
+        <li>Thématique d'intérêt et objectif principal pour 2027.</li>
+      </ul>
+      <p>Aucune donnée bancaire n'est collectée par ce site.</p>
+
+      <h2>3. Finalités</h2>
+      <p>Ces informations servent uniquement à :</p>
+      <ul>
+        <li>enregistrer et traiter ta demande d'inscription ;</li>
+        <li>te transmettre les informations pratiques de la masterclass (date, horaires, format, tarif, modalités) ;</li>
+        <li>t'envoyer des communications relatives au programme et à l'accompagnement 2027 ;</li>
+        <li>mieux adapter le contenu de la masterclass aux attentes des participants.</li>
+      </ul>
+
+      <h2>4. Base légale</h2>
+      <p>Le traitement repose sur ton consentement, exprimé en cochant la case prévue dans le formulaire. Tu peux le retirer à tout moment.</p>
+
+      <h2>5. Stockage et destinataires</h2>
+      <p>Les réponses sont enregistrées dans un tableur Google Sheets accessible uniquement à l'organisateur. Les données ne sont <strong>jamais vendues ni louées</strong> à des tiers.</p>
+
+      <h2>6. Durée de conservation</h2>
+      <p>Les données sont conservées pendant la durée du programme et de l'accompagnement 2027, puis au maximum 12 mois après ton dernier échange avec l'organisateur, sauf demande de suppression de ta part.</p>
+
+      <h2>7. Tes droits</h2>
+      <p>Tu peux à tout moment demander l'accès, la rectification ou la suppression de tes données, ou demander à ne plus recevoir de communications, en contactant l'organisateur.</p>
+
+      <h2>8. Cookies</h2>
+      <p>Ce site n'utilise pas de cookies publicitaires ni de traceurs. Il enregistre seulement, dans ton navigateur, l'heure de ta dernière inscription afin d'éviter les envois en double. Les polices d'écriture sont chargées depuis Google Fonts.</p>
+
+      <a href="index.html" class="btn btn--ghost back">← Retour à l'accueil</a>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script>
+    (function () {
+      var c = window.SITE_CONFIG || {};
+      var org = (c.organizerName || "").trim();
+      var el = document.querySelector("[data-cfg-inline]");
+      if (org && el) el.textContent = " (" + org + ")";
+      var parts = [];
+      var wa = (c.whatsappNumber || "").replace(/[^\d]/g, "");
+      if (wa) parts.push('<a href="https://wa.me/' + wa + '" target="_blank" rel="noopener">sur WhatsApp</a>');
+      if ((c.email || "").trim()) parts.push('<a href="mailto:' + c.email.trim() + '">par e-mail (' + c.email.trim() + ')</a>');
+      if (parts.length) document.querySelector("[data-contact]").innerHTML = parts.join(" ou ");
+    })();
+  </script>
+</body>
+</html>
