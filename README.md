@@ -3,6 +3,9 @@
 Landing page de la masterclass de fin d'année 2026 **« Triangle du succès en 2027 »**.
 *De l'idée à ton premier business digital. Prépare aujourd'hui les opportunités de demain.*
 
+🌐 **En ligne :** https://digital-business-revolution-2027.vercel.app
+📦 **Dépôt :** https://github.com/nangaalexiscamara4pixel/Digital-revolution — chaque `git push` sur `main` redéploie automatiquement le site.
+
 Site 100 % statique (HTML5 + CSS3 + JavaScript, sans framework ni build), hébergeable gratuitement sur **GitHub + Vercel**.
 Le formulaire d'inscription envoie de vraies données vers **Google Sheets** via **Google Apps Script** (gratuit).
 
