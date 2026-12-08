@@ -703,6 +703,124 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .footer { padding-bottom: 56px; }
 }
 
+/* ---------- Images des piliers ---------- */
+.pillar__img {
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
+  border-radius: 20px; border: 1px solid var(--border); background: var(--bg-3);
+}
+.hero__actions + .hero__text { margin-top: 28px; }
+.pillar__program summary span { display: inline-flex; align-items: center; gap: 8px; }
+.pillar__count {
+  font-family: var(--font); font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+  background: var(--accent-bg); color: var(--accent);
+}
+
+/* =====================================================================
+   Téléphone (< 640px) — optimisé pour Facebook / navigateurs intégrés
+   ===================================================================== */
+@media (max-width: 639px) {
+  body { font-size: .97rem; }
+  .container { padding: 0 16px; }
+  .section { padding: 60px 0; }
+  .section__head { margin-bottom: 30px; }
+  .section__title { font-size: clamp(1.45rem, 6.6vw, 1.9rem); }
+  .section__lead { font-size: .98rem; }
+
+  /* Hero : l'essentiel et le bouton visibles tout de suite */
+  .hero { padding: calc(var(--header-h) + 22px) 0 44px; }
+  .badge { font-size: .64rem; letter-spacing: .08em; padding: 7px 12px; }
+  .hero__concept { margin: 16px 0 6px; font-size: .95rem; }
+  .hero__title { font-size: clamp(1.8rem, 9vw, 2.5rem); }
+  .hero__slogan { font-size: 1rem; margin-top: 12px; }
+  .hero__question { margin: 16px 0 0; font-size: 1rem; padding: 12px 14px; }
+  .hero__actions { margin-top: 20px; }
+  .hero__actions .btn--lg { --pad-y: 16px; font-size: .95rem; }
+  .hero__text { font-size: .95rem; }
+  .hero__inner { gap: 24px; }
+  .triangle { width: min(100%, 300px); margin-top: 58px; }
+  .node__icon { width: 44px; height: 44px; border-radius: 13px; }
+  .node__icon .ico { width: 22px; height: 22px; }
+  .node--top { bottom: calc(89.2% - 22px); }
+  .node__label { font-size: .7rem; }
+  .node__label small { font-size: .65rem; }
+  .node--left { left: -6%; }
+  .node--right { right: -6%; }
+  .hero__strip { margin-top: 32px; padding: 16px; font-size: .82rem; }
+
+  /* Problèmes */
+  .problem { padding: 16px; gap: 14px; }
+  .problem__icon { width: 40px; height: 40px; }
+  .insight { flex-direction: column; padding: 20px; gap: 14px; }
+
+  /* Piliers */
+  .pillar { padding: 12px; gap: 18px; border-radius: 22px; margin-bottom: 22px; }
+  .pillar__img { border-radius: 14px; }
+  .pillar__body { padding: 0 4px 6px; }
+  .pillar__label { font-size: .68rem; gap: 10px; }
+  .pillar__icon { width: 36px; height: 36px; }
+  .pillar__title { font-size: 1.22rem; }
+  .pillar__program summary { padding: 14px; font-size: .92rem; }
+  .checklist { padding: 0 14px 14px; gap: 9px; }
+  .checklist li { font-size: .92rem; }
+  .pillar__goal { padding: 14px; font-size: .93rem; }
+
+  /* Approche pratique : grille 2 colonnes compacte */
+  .features { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .feature { padding: 16px 14px; }
+  .feature__icon { width: 40px; height: 40px; margin-bottom: 12px; border-radius: 12px; }
+  .feature h3 { font-size: .92rem; }
+  .feature p { font-size: .82rem; line-height: 1.5; }
+
+  /* Accompagnement */
+  .highlight { padding: 28px 18px; border-radius: 24px; }
+  .community { gap: 8px; }
+  .community li { padding: 12px 14px; font-size: .93rem; }
+
+  /* Boutique */
+  .option { padding: 24px 18px; }
+  .option h3 { font-size: 1.25rem; }
+  .option .btn { width: 100%; }
+
+  /* Profils : 2 colonnes */
+  .profiles { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .profile { flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px; }
+  .profile p { font-size: .85rem; line-height: 1.4; }
+  .profile .ico { width: 24px; height: 24px; }
+  .profiles .profile:last-child { grid-column: 1 / -1; }
+  .callout { padding: 16px; align-items: flex-start; }
+
+  /* Formateur */
+  .trainer { gap: 26px; }
+  .trainer__frame { max-width: 260px; }
+  .trainer__actions .btn { flex-basis: 100%; }
+
+  /* Inscription */
+  .infos, .form-card { padding: 20px 16px; border-radius: 20px; }
+  .infos__list > div { padding: 10px 0; }
+  .infos__list dt { font-size: .85rem; }
+  .infos__list dd { font-size: .9rem; }
+  .form { gap: 16px; }
+
+  /* FAQ */
+  .faq__item summary { padding: 16px; font-size: .95rem; }
+  .faq__answer { padding: 0 16px 16px; font-size: .93rem; }
+  .faq__cta .btn { width: 100%; }
+
+  /* Final + footer */
+  .final { padding: 70px 0; }
+  .final p { font-size: .98rem; }
+  .footer { padding-top: 44px; }
+
+  /* Bouton WhatsApp compact au-dessus de la barre d'inscription */
+  .wa-float { width: 54px; height: 54px; padding: 0; justify-content: center; right: 14px; bottom: 84px; }
+}
+
+/* Très petits écrans (≤ 360px) */
+@media (max-width: 360px) {
+  .features, .profiles { grid-template-columns: 1fr; }
+  .hero__title { font-size: 1.85rem; }
+}
+
 /* ---------- Accessibilité : réduire les animations ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

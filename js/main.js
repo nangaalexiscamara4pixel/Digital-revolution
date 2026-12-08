@@ -115,6 +115,15 @@
     if (clean(trainer.name)) img.alt = "Photo de " + clean(trainer.name);
   }
 
+  // Programmes des piliers : nombre de points + repliés sur téléphone
+  var isPhone = window.matchMedia("(max-width: 639px)").matches;
+  $$(".pillar__program").forEach(function (d) {
+    var n = $$("li", d).length;
+    var label = $("summary span", d);
+    if (label) label.insertAdjacentHTML("beforeend", ' <span class="pillar__count">' + n + " points</span>");
+    if (isPhone) d.removeAttribute("open");
+  });
+
   /* ---------------------------------------------------------------
      2. Navigation
      --------------------------------------------------------------- */
