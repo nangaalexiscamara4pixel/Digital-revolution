@@ -20,11 +20,8 @@ window.SITE_CONFIG = {
   /* ---------- Informations pratiques (section Inscription) ---------- */
   event: {
     period: "Fin d'année 2026",
-    date: "À CONFIRMER",          // ex : "Samedi 19 décembre 2026"
-    schedule: "À CONFIRMER",      // ex : "10h00 – 17h00 (heure de Conakry, GMT)"
-    format: "À CONFIRMER",        // ex : "En ligne (Zoom)" ou "Présentiel — Conakry"
-    price: "À CONFIRMER",         // ex : "150 000 GNF"
-    participation: "À CONFIRMER"  // ex : "Paiement par Orange Money avant le …"
+    format: "En ligne",
+    price: "250 000 GNF"          // tarif affiché tel quel, avec sa devise
   },
 
   /* ---------- Contact ---------- */

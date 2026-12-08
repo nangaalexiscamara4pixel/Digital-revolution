@@ -50,11 +50,8 @@ Tout se fait dans **`js/config.js`**, sauf mention contraire.
 | Lien de prise de rendez-vous | `appointmentUrl` | `"https://…"` |
 | Portfolio / LinkedIn du formateur | `trainer.portfolio`, `trainer.linkedin` | `"https://…"` |
 | E-mail de contact | `email` | `"contact@mondomaine.com"` |
-| Date exacte | `event.date` | `"Samedi 19 décembre 2026"` |
-| Horaires | `event.schedule` | `"10h – 17h (GMT)"` |
-| Format | `event.format` | `"En ligne (Zoom)"` |
-| Tarif | `event.price` | `"150 000 GNF"` |
-| Modalités de participation | `event.participation` | `"Paiement Orange Money"` |
+| Format | `event.format` | `"En ligne"` |
+| Tarif | `event.price` | `"250 000 GNF"` |
 | Lien Yomi Store | `yomiStoreUrl` | `"https://…"` |
 | Réseaux sociaux | `social.facebook`, `instagram`, `tiktok`, `youtube`, `linkedin` | `"https://facebook.com/…"` |
 | Nom du formateur | `trainer.name` | `"Prénom Nom"` |
