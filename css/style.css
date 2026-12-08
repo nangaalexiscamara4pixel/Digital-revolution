@@ -704,9 +704,20 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 
 /* ---------- Images des piliers ---------- */
+/* Images affichées entières, à leur format d'origine (seul le visuel IA, très haut,
+   est recadré sur ses marges vides via un style en ligne dans index.html) */
 .pillar__img {
-  display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
-  border-radius: 20px; border: 1px solid var(--border); background: var(--bg-3);
+  display: block; width: 100%; height: auto; object-fit: cover;
+  border-radius: 20px; border: 1px solid var(--border-2); background: var(--bg-3);
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .8);
+}
+.pillar__num {
+  display: inline-block; margin-bottom: 10px; padding: 5px 12px; border-radius: 999px;
+  font-size: .7rem; font-weight: 800; letter-spacing: .16em;
+  background: var(--accent-bg); color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+}
+@media (min-width: 960px) {
+  .pillar__img { max-height: min(640px, calc(100vh - var(--header-h) - 60px)); width: auto; max-width: 100%; margin: 0 auto; }
 }
 .hero__actions + .hero__text { margin-top: 28px; }
 .pillar__program summary span { display: inline-flex; align-items: center; gap: 8px; }
