@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!--
+  Affiches « 3 piliers » 1080×1350 — DIGITAL BUSINESS REVOLUTION 2027
+  affiche-3piliers.html?v=a  (photo : femme à l'ordinateur)
+  affiche-3piliers.html?v=b  (photo : femme souriante, fond blanc)
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&family=Sora:wght@700;800&display=block" rel="stylesheet">
+<style>
+  :root { --bg:#0a0b1f; --violet:#7c3aed; --orange:#ea580c; --teal:#0d9488; --cyan:#22d3ee; --yellow:#facc15; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--bg); }
+  body { font-family: Inter, sans-serif; color: #fff; }
+  .poster { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+  svg.i { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  .logo { display: flex; align-items: center; gap: 12px; font-family: Sora; }
+  .logo svg { width: 54px; height: 54px; }
+  .logo b { display: block; font-size: 28px; letter-spacing: 2px; line-height: 1; }
+  .logo span { display: block; font-size: 18px; letter-spacing: 8px; font-weight: 800; margin-top: 4px; color: #c4b5fd; }
+  .badge { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; background: var(--yellow); color: #111; font-weight: 900; font-size: 22px; letter-spacing: 1.5px; }
+  .badge svg { width: 26px; height: 26px; }
+
+  /* Cartes / bandes piliers : fonds pleins, texte blanc */
+  .c-ia { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+  .c-ali { background: linear-gradient(135deg, #f97316, #c2410c); }
+  .c-mk { background: linear-gradient(135deg, #14b8a6, #0f766e); }
+
+  .price { font-family: Sora; font-weight: 800; }
+  .cta { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 22px 26px 22px 32px; border-radius: 26px; background: #fff; color: #0a0b1f; box-shadow: 0 20px 50px -18px rgba(0,0,0,.8); }
+  .cta strong { display: block; font-family: Sora; font-weight: 800; font-size: 38px; line-height: 1.05; }
+  .cta .url { display: block; margin-top: 6px; font-size: 21px; font-weight: 800; color: #4338ca; }
+  .wa { display: flex; align-items: center; gap: 10px; padding: 16px 20px; border-radius: 18px; background: #16a34a; color: #fff; font-weight: 900; font-size: 26px; white-space: nowrap; }
+  .wa svg { width: 34px; height: 34px; }
+
+  /* ================= VERSION A ================= */
+  .va .photo, .va .shade { position: absolute; left: 0; right: 0; top: 0; height: 660px; } .va .photo { background: url(../affiches/sources/theme-ia.jpg) center 18%/cover; filter: brightness(1.22) saturate(1.1); }
+  .va .shade { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,11,31,.7) 0%, rgba(10,11,31,0) 18%, rgba(10,11,31,0) 50%, rgba(10,11,31,.92) 80%, #0a0b1f 100%); }
+  .va .top { position: absolute; left: 56px; right: 56px; top: 48px; display: flex; justify-content: space-between; align-items: center; }
+  .va .head { position: absolute; left: 56px; right: 56px; top: 440px; }
+  .va .kick { display: inline-block; padding: 8px 18px; border-radius: 10px; background: #fff; color: #0a0b1f; font-weight: 900; font-size: 24px; letter-spacing: 1px; }
+  .va h1 { font-family: Sora; font-weight: 800; font-size: 82px; line-height: .98; letter-spacing: -2px; margin-top: 14px; text-shadow: 0 4px 24px rgba(0,0,0,.6); }
+  .va h1 em { font-style: normal; color: var(--cyan); }
+  .va .lead { position: absolute; left: 56px; right: 56px; top: 690px; font-size: 34px; font-weight: 800; line-height: 1.2; }
+  .va .lead b { color: var(--yellow); }
+  .va .cards { position: absolute; left: 56px; right: 56px; top: 760px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .va .card { border-radius: 26px; padding: 22px 22px 24px; height: 268px; display: flex; flex-direction: column; box-shadow: 0 18px 40px -16px rgba(0,0,0,.8); }
+  .va .card .row { display: flex; justify-content: space-between; align-items: center; }
+  .va .card .num { font-family: Sora; font-weight: 800; font-size: 22px; letter-spacing: 2px; padding: 6px 14px; border-radius: 999px; background: rgba(0,0,0,.28); }
+  .va .card .ic { width: 70px; height: 70px; }
+  .va .top .logo { padding: 10px 18px 10px 12px; border-radius: 18px; background: rgba(10,11,31,.82); }
+  .va .bottom { top: 1070px !important; }
+  .va .card h3 { margin-top: auto; font-family: Sora; font-weight: 800; font-size: 31px; line-height: 1.12; }
+  .va .bottom { position: absolute; left: 56px; right: 56px; top: 1052px; }
+  .va .pricebar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .va .pricebar .price { font-size: 64px; line-height: 1; }
+  .va .pricebar .price small { display: block; font-family: Inter; font-weight: 900; font-size: 20px; letter-spacing: 3px; color: var(--yellow); margin-bottom: 6px; }
+  .va .tags { display: flex; gap: 10px; }
+  .va .tag { padding: 12px 18px; border-radius: 14px; border: 3px solid #fff; font-weight: 900; font-size: 22px; }
+
+  /* ================= VERSION B ================= */
+  .vb { background: var(--bg); }
+  .vb .white { position: absolute; left: 0; right: 0; top: 0; height: 690px; background: #fff; clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%); }
+  .vb .white img { position: absolute; right: -70px; bottom: 0; height: 640px; mix-blend-mode: multiply; -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 24%), linear-gradient(90deg, transparent 0, #000 20%); -webkit-mask-composite: source-in; }
+  .vb .top { position: absolute; left: 56px; top: 48px; }
+  .vb .logo b { color: #0a0b1f; } .vb .logo span { color: #6d28d9; }
+  .vb .head { position: absolute; left: 56px; top: 150px; width: 560px; color: #0a0b1f; }
+  .vb .badge { background: #0a0b1f; color: #fff; }
+  .vb .badge svg { color: var(--yellow); }
+  .vb h1 { font-family: Sora; font-weight: 800; font-size: 76px; line-height: 1; letter-spacing: -2px; margin-top: 26px; }
+  .vb h1 em { font-style: normal; color: #6d28d9; }
+  .vb .sub { margin-top: 22px; font-size: 27px; font-weight: 800; line-height: 1.3; }
+  .vb .sub span { display: inline-block; padding: 4px 12px; border-radius: 8px; background: var(--yellow); }
+  .vb .sec { position: absolute; left: 56px; right: 56px; top: 680px; display: flex; align-items: center; gap: 16px; font-family: Sora; font-weight: 800; font-size: 32px; }
+  .vb .sec::after { content: ""; flex: 1; height: 4px; border-radius: 4px; background: linear-gradient(90deg, #fff, rgba(255,255,255,0)); }
+  .vb .strips { position: absolute; left: 56px; right: 56px; top: 742px; display: flex; flex-direction: column; gap: 14px; }
+  .vb .strip { display: flex; align-items: center; gap: 22px; padding: 16px 24px; border-radius: 22px; height: 108px; }
+  .vb .strip .n { font-family: Sora; font-weight: 800; font-size: 56px; line-height: 1; width: 44px; text-align: center; opacity: .95; }
+  .vb .strip .ic { width: 64px; height: 64px; padding: 12px; border-radius: 16px; background: rgba(255,255,255,.22); flex-shrink: 0; }
+  .vb .strip h3 { font-family: Sora; font-weight: 800; font-size: 32px; line-height: 1.1; }
+  .vb .strip p { margin-top: 4px; font-size: 22px; font-weight: 700; }
+  .vb .bottom { position: absolute; left: 56px; right: 56px; top: 1112px; }
+  .vb .pricebar { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 16px; }
+  .vb .pricebar .price { font-size: 52px; line-height: 1; }
+  .vb .pricebar .price small { font-family: Inter; font-weight: 900; font-size: 22px; color: var(--yellow); letter-spacing: 2px; margin-right: 12px; }
+  .vb .pricebar .tag { font-weight: 900; font-size: 24px; padding: 8px 16px; border-radius: 12px; border: 3px solid #fff; }
+  .vb .cta { padding: 18px 22px 18px 28px; }
+  .vb .cta strong { font-size: 34px; }
+  .vb .cta .url { font-size: 19px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r="1.3" fill="currentColor"/><circle cx="15" cy="14" r="1.3" fill="currentColor"/><path d="M2 13v3M22 13v3"/></symbol>
+  <symbol id="ship" viewBox="0 0 24 24"><path d="M3 15l1.6 4.5c.2.6.8 1 1.4 1h12c.6 0 1.2-.4 1.4-1L21 15z"/><path d="M5 15V9h14v6M9 9V5h6v4"/></symbol>
+  <symbol id="mega" viewBox="0 0 24 24"><path d="M3 11v3a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.37 9.37 0 0 1 6.67 2.77 9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43zm8.03-17.46A11.28 11.28 0 0 0 12.05.72C5.8.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.6l6.02-1.58a11.33 11.33 0 0 0 5.42 1.38c6.25 0 11.34-5.09 11.35-11.34a11.27 11.27 0 0 0-3.32-8.02z"/></symbol>
+  <symbol id="logo" viewBox="0 0 40 40"><path d="M20 4 37 34H3z" fill="none" stroke="#8b5cf6" stroke-width="3.2" stroke-linejoin="round"/><circle cx="20" cy="4.5" r="3.2" fill="#8b5cf6"/><circle cx="36.5" cy="33.5" r="3.2" fill="#22d3ee"/><circle cx="3.5" cy="33.5" r="3.2" fill="#f97316"/></symbol>
+</svg>
+
+<!-- ================= VERSION A ================= -->
+<div class="poster va" id="a" hidden>
+  <div class="photo"></div><div class="shade"></div>
+  <div class="top">
+    <div class="logo"><svg><use href="#logo"/></svg><div><b>DBR</b><span>2027</span></div></div>
+    <div class="badge"><svg class="i"><use href="#globe"/></svg>MASTERCLASS 100 % EN LIGNE</div>
+  </div>
+  <div class="head">
+    <span class="kick">TRIANGLE DU SUCCÈS 2027</span>
+    <h1>DIGITAL BUSINESS<br><em>REVOLUTION</em> 2027</h1>
+  </div>
+  <p class="lead">1 masterclass, <b>3 compétences</b> pour lancer ton business :</p>
+  <div class="cards">
+    <div class="card c-ia"><div class="row"><span class="num">PILIER 1</span><svg class="i ic"><use href="#bot"/></svg></div><h3>Intelligence artificielle &amp; Claude</h3></div>
+    <div class="card c-ali"><div class="row"><span class="num">PILIER 2</span><svg class="i ic"><use href="#ship"/></svg></div><h3>E-commerce &amp; import Chine avec Alibaba</h3></div>
+    <div class="card c-mk"><div class="row"><span class="num">PILIER 3</span><svg class="i ic"><use href="#mega"/></svg></div><h3>Marketing digital &amp; vente en ligne</h3></div>
+  </div>
+  <div class="bottom">
+    <div class="pricebar">
+      <div class="price"><small>TARIF</small>250 000 GNF</div>
+      <div class="tags"><span class="tag">100 % en ligne</span><span class="tag">3 piliers</span></div>
+    </div>
+    <div class="cta">
+      <div><strong>RÉSERVE TA PLACE</strong><span class="url">digital-business-revolution-2027.vercel.app</span></div>
+      <div class="wa"><svg><use href="#wa"/></svg>+224 610 32 44 03</div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= VERSION B ================= -->
+<div class="poster vb" id="b" hidden>
+  <div class="white"><img src="../affiches/sources/theme-alibaba.jpg"></div>
+  <div class="top"><div class="logo"><svg><use href="#logo"/></svg><div><b>DBR</b><span>2027</span></div></div></div>
+  <div class="head">
+    <span class="badge"><svg class="i"><use href="#globe"/></svg>MASTERCLASS EN LIGNE</span>
+    <h1>Lance ton<br>business<br><em>digital</em> en 2027</h1>
+    <p class="sub"><span>DIGITAL BUSINESS REVOLUTION 2027</span></p>
+  </div>
+  <div class="sec">3 PILIERS · 1 SEULE MASTERCLASS</div>
+  <div class="strips">
+    <div class="strip c-ia"><span class="n">1</span><svg class="i ic"><use href="#bot"/></svg><div><h3>Intelligence artificielle &amp; Claude</h3><p>Travailler plus vite et créer avec l'IA</p></div></div>
+    <div class="strip c-ali"><span class="n">2</span><svg class="i ic"><use href="#ship"/></svg><div><h3>E-commerce &amp; import Chine (Alibaba)</h3><p>Acheter en Chine, vendre en Guinée</p></div></div>
+    <div class="strip c-mk"><span class="n">3</span><svg class="i ic"><use href="#mega"/></svg><div><h3>Marketing digital &amp; vente en ligne</h3><p>Facebook, Meta Ads et WhatsApp Business</p></div></div>
+  </div>
+  <div class="bottom">
+    <div class="pricebar">
+      <div class="price"><small>TARIF</small>250 000 GNF</div>
+      <span class="tag">100 % en ligne</span>
+    </div>
+    <div class="cta">
+      <div><strong>RÉSERVE TA PLACE</strong><span class="url">digital-business-revolution-2027.vercel.app</span></div>
+      <div class="wa"><svg><use href="#wa"/></svg>+224 610 32 44 03</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  var v = (location.search.match(/v=(\w)/) || [])[1] || "a";
+  document.getElementById(v).hidden = false;
+</script>
+</body>
+</html>
