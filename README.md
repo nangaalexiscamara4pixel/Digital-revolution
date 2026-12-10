@@ -55,7 +55,7 @@ Tout se fait dans **`js/config.js`**, sauf mention contraire.
 | Lien Yomi Store | `yomiStoreUrl` | `"https://…"` |
 | Réseaux sociaux | `social.facebook`, `instagram`, `tiktok`, `youtube`, `linkedin` | `"https://facebook.com/…"` |
 | Nom du formateur | `trainer.name` | `"Prénom Nom"` |
-| Photo du formateur | `trainer.photo` + le fichier dans `assets/images/` | `"assets/images/formateur.jpg"` |
+| Photo du formateur | `trainer.photo` + le fichier dans `assets/images/` | `"assets/images/formateur-2026-12.jpg"` |
 | Nom de l'organisateur (page confidentialité) | `organizerName` | `"Mon entreprise"` |
 | URL du formulaire | `formEndpoint` | voir section 3 |
 | **Domaine du site** | `index.html` (balises `canonical`, `og:url`, `og:image`, `twitter:image`), `robots.txt`, `sitemap.xml` | remplacer `VOTRE-DOMAINE.vercel.app` |

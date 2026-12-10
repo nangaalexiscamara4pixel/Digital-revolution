@@ -50,7 +50,7 @@ window.SITE_CONFIG = {
   trainer: {
     name: "Nanga Alexis Camara",
     role: "Formateur & entrepreneur digital",
-    photo: "assets/images/formateur.jpg",
+    photo: "assets/images/formateur-2026-12.jpg",
     portfolio: "https://portfolio-nanga.vercel.app",
     linkedin: "https://www.linkedin.com/in/nanga-alexis-camara-292045242"
   },
